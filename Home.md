@@ -25,3 +25,5 @@ Para sair do prompt do python digitar:
 
 Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
 https://github.com/gomona157/caderno1
+
+ Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
