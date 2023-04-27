@@ -41,7 +41,7 @@ R:Abra o Ren'Py, clique em "+ Create New Project"; Em seguida, coloque o nome do
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: definir b = Caractere
 
 3.4 - Como exibir a fala do personagem?
 
