@@ -28,3 +28,21 @@ https://github.com/gomona157/caderno1
 
  Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 https://github.com/gomona157/caderno1/commit/fdd076f1ec1a551ff14b1047b93c986f47acc75b
+
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
